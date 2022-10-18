@@ -1,4 +1,5 @@
 ### Backlog del producto
+Metodo utilizado para la estimación de las histrias de usuario fue **Planning Poker**
 
 ## Listado de historias de usuario 
 
