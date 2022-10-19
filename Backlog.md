@@ -12,4 +12,5 @@ El método utilizado para la estimación de las historias de usuario fue **Plann
 | [HU05](HU05) | Consultar listado de coleccionistas | 2 | 
 | [HU06](HU06) | Consultar la información detallada de coleccionista | 2 | 
 | [HU07](HU07) | Crear un album | 5 | 
-| [HU08](HU08) | Asociar tracks con un album | 8 |
+| [HU08](HU08) | Menú de Navegación | 2 |
+| [HU09](HU09) | Agregar Track a un álbum | 8 |
