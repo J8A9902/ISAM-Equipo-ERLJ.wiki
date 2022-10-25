@@ -8,9 +8,11 @@
    * [Mockup navegable](https://www.figma.com/proto/kSPAopx6Wzeex6BBwD4Fgs/Mockups-Proyecto-moviles?page-id=0%3A1&node-id=1%3A94&viewport=372%2C-521%2C0.8&scaling=scale-down&starting-point-node-id=1%3A94 "Backlog")
    * [Reunion Semana 1](https://web.microsoftstream.com/video/ad141af5-6685-4815-8c2c-d098a9400c1d)
    * [Reunion Semana 2](https://web.microsoftstream.com/video/0eeeb29a-e1c7-4092-a6bb-ef7fa5ec9f08)
+   * [Retrospectiva](retrospectiva "Retrospectiva")
 -----------------
 
 #### Sprint 1
+
 
 -----------------
 
