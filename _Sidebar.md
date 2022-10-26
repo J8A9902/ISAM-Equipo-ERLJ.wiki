@@ -13,6 +13,8 @@
 
 #### Sprint 1
 
+* [Estrategia de pruebas](estrategia-de-pruebas "Estrategia de pruebas")
+
 
 -----------------
 
