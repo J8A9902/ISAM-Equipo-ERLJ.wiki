@@ -14,7 +14,7 @@
 #### Sprint 1
 
 * [Estrategia de pruebas](estrategia-de-pruebas "Estrategia de pruebas")
-* [Reunion Semana 3](https://web.microsoftstream.com/video/ad141af5-6685-4815-8c2c-d098a9400c1d)
+* [Reunion Semana 3](https://web.microsoftstream.com/video/165558e6-1344-4827-b7ee-413d77328bf4)
 
 -----------------
 
