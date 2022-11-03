@@ -12,7 +12,7 @@
 -----------------
 
 #### Sprint 1
-
+* [Diseño arquitectónico del sistema](diseno-arquitectónico-del-sistema "Diseño arquitectónico del sistema")
 * [Estrategia de pruebas](estrategia-de-pruebas "Estrategia de pruebas")
 * [Reunion Semana 3](https://web.microsoftstream.com/video/165558e6-1344-4827-b7ee-413d77328bf4)
 
