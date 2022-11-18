@@ -4,7 +4,7 @@ De acuerdo a lo proyectado (línea gris), se esperaba mantener un ritmo de traba
 
 ![VelocidadSprint1](https://user-images.githubusercontent.com/98785911/202747952-c7fbbcb5-1696-4adf-97d6-741918f3ea97.png)
 
-### REFLEXIÓN DE LA EXTIMACIÓN DE LA ITERACIÓN 1
+### REFLEXIÓN DE LA ESTIMACIÓN DE LA ITERACIÓN 1
 
 La estimación que se realizo en el inceptión fue acertada en cuanto al número de puntos de historia de usuario para cada HU en cuanto a la cantidad de trabajo necesario respecto a una HU base. El desarrollo de la iteración 1 se vio afectada por la curva de aprendizaje que requirió trabajar con herramientas nuevas para los cuatro integrantes del equipo, sin embargo, la planeación desarrollada sirvió para mantener el ritmo de trabajo esperado y al finalizar la iteración realizar la entrega como se esperaba.
 
