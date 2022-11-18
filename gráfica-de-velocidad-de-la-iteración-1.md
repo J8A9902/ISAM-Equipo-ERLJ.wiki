@@ -1,4 +1,4 @@
-###GRAFICA DE VELOCIDAD DE LA ITERACIÓN 1
+### GRAFICA DE VELOCIDAD DE LA ITERACIÓN 1
 
 De acuerdo a lo proyectado (línea gris), se esperaba mantener un ritmo de trabajo con mayor carga al inicio de la iteración y al finalizar el sprint tener la mayor parte realizada, sin embargo, debido a la curva de aprendizaje necesaria tanto del IDE como del lenguaje de programación, el avance inicial fue más lento de lo esperado, una vez se logró obtener la información necesaria se logró avanzar de mejor manera y al finalizar el sprint se cumple efectivamente con las tareas propuestas. Adicional a las tareas propuestas para cada HU seleccionadas para desarrollar en el Sprint 1, se desarrollo la funcionalidad de menú inicial como extra al trabajo planteado. Al finalizar el Sprint y de acuerdo a la retrospectiva, se tomaron medidas necesaria para ajustar los procesos y realizar el Sprint 2 de una mejor y más eficiente forma.
 
