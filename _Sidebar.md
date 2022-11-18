@@ -22,6 +22,7 @@
 #### Sprint 2
 
 * [Reunion Semana 5](https://web.microsoftstream.com/video/939b6e69-32af-4df2-9970-4f040b0071df)
+* [Reunion Semana 6](https://web.microsoftstream.com/video/7b93ad78-d538-4dc7-ac92-14fb067ecaaa)
 
 -----------------
 #### Sprint 3
