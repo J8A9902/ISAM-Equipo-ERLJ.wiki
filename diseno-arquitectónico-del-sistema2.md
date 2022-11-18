@@ -28,8 +28,8 @@ Con esta información a nivel de diagrama de clases damos alcance a la arquitect
 
 ### Diagrama de componentes
 
-<img width="459" alt="Diagrama_de_componentes" src="https://user-images.githubusercontent.com/98785911/199844591-5b7f19aa-3fdf-489d-a206-537158da724b.png">
+![component](https://user-images.githubusercontent.com/98785911/202738758-65e34e56-23ea-4b84-af48-fcfce68eab72.png)
 
-En el diagrama de componentes ilustramos el diseño arquitectónico a nivel de las dos historias de usuario en mención mediante el patrón MVVM, con 2 actividades, cada una con un fragmento, la primera para Album y la segunda para Detalle Álbum. Estas dos actividades se comunican por medio de la VistaModelo con el Modelo Album que es un repository, a su vez este repository se comunica con el servicio de datos remotos (backend) mediante llamados HTTP.
+En el diagrama de componentes ilustramos el diseño arquitectónico a nivel de las cinco historias de usuario en mención mediante el patrón MVVM, con 1 actividad y 6 fragmentos uno para cada funcionalidad. Esta actividad se comunican por medio de la VistaModelo con el Modelo que a su vez se comunica con el servicio de datos remotos (backend) mediante llamados HTTP.
 
-De esta manera abarcamos la totalidad de las 2 historias de usuario del Sprint 1 desarrolladas mediante el patrón idóneo para aplicaciones móviles android.
+De esta manera abarcamos la totalidad de las 5 historias de usuario del Sprint 2 desarrolladas mediante el patrón idóneo para aplicaciones móviles android.
