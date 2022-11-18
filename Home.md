@@ -10,4 +10,6 @@
  [Semana 4](https://web.microsoftstream.com/video/1e89a6d1-fd36-432e-a8b2-1b789d3ed802)
 
  [Semana 5](https://web.microsoftstream.com/video/939b6e69-32af-4df2-9970-4f040b0071df)
+ 
+ [Semana 6](https://web.microsoftstream.com/video/7b93ad78-d538-4dc7-ac92-14fb067ecaaa)
 
