@@ -24,9 +24,10 @@
 * [Diseño arquitectónico del sistema](diseno-arquitectónico-del-sistema2 "Diseño arquitectónico del sistema2")
 * [Reunion Semana 5](https://web.microsoftstream.com/video/939b6e69-32af-4df2-9970-4f040b0071df)
 * [Reunion Semana 6](https://web.microsoftstream.com/video/7b93ad78-d538-4dc7-ac92-14fb067ecaaa)
-* [Micro optimizadores](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EcggGB5_WzFJgcoVGQe7enoBBC56hI6czFyw16a_C4aCIA?e=89vnk5)
+* [Micro optimizadores](https://uniandes-my.sharepoint.com/:w:/g/personal/a_fajardor_uniandes_edu_co/EdTaMfCQkNhBupnClAVL5rQB0DK7lGUDbwdR3q2csLbGAQ?e=MXZou4)
 * [Gráfica y reflexión de velocidad de la iteración 1](gráfica-de-velocidad-de-la-iteración-1)
 * [Estrategia de pruebas](estrategia-de-pruebas2 "Estrategia de pruebas")
+* [Perfilamiento](perfilamiento "Perfilamiento")
 -----------------
 #### Sprint 3
 
