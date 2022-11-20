@@ -16,7 +16,7 @@
 ![class-diagram](https://user-images.githubusercontent.com/98785911/202911543-34ddd54f-c899-4623-960b-f324b95e1c40.png)
 
 
-Para este segundo Sprint y el desarrollo de las historias de usuario seleccionadas presentamos un diagrama de clases del sistema con 3 clases, álbum, artista y coleccionista, donde 1 coleccionista puede tener 1 o muchos álbumes, 1 álbum puede tener 1 o mucho artistas y un artista puede tener uno o mucho álbumes.
+Para este segundo Sprint y el desarrollo de las historias de usuario seleccionadas presentamos un diagrama de clases del sistema con 3 clases, álbum, musician y coleccionista, donde 1 coleccionista puede tener 1 o muchos álbumes, 1 álbum puede tener 1 o mucho artistas y un artista puede tener uno o mucho álbumes.
 
 Cada una de las clases tienen sus respectivos atributos, cada uno con su tipo de dato, en su mayoría son strings que se cargan del backend de la aplicación. 
 
