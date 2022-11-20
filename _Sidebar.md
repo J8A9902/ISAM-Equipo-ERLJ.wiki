@@ -26,6 +26,7 @@
 * [Reunion Semana 6](https://web.microsoftstream.com/video/7b93ad78-d538-4dc7-ac92-14fb067ecaaa)
 * [Micro optimizadores](https://uniandes-my.sharepoint.com/:w:/g/personal/a_fajardor_uniandes_edu_co/EdTaMfCQkNhBupnClAVL5rQB0DK7lGUDbwdR3q2csLbGAQ?e=MXZou4)
 * [Gráfica y reflexión de velocidad de la iteración 1](gráfica-de-velocidad-de-la-iteración-1)
+* [Estrategia de pruebas](estrategia-de-pruebas2 "Estrategia de pruebas")
 -----------------
 #### Sprint 3
 
