@@ -13,7 +13,7 @@
 
 #### Diagrama de clases
 
-![class-diagram](https://user-images.githubusercontent.com/98785911/202614139-44eab5bf-b886-4597-a078-13d335a213b6.jpeg)
+![class-diagram](https://user-images.githubusercontent.com/98785911/202911543-34ddd54f-c899-4623-960b-f324b95e1c40.png)
 
 
 Para este segundo Sprint y el desarrollo de las historias de usuario seleccionadas presentamos un diagrama de clases del sistema con 3 clases, álbum, artista y coleccionista, donde 1 coleccionista puede tener 1 o muchos álbumes, 1 álbum puede tener 1 o mucho artistas y un artista puede tener uno o mucho álbumes.
@@ -28,8 +28,8 @@ Con esta información a nivel de diagrama de clases damos alcance a la arquitect
 
 ### Diagrama de componentes
 
-![component](https://user-images.githubusercontent.com/98785911/202738758-65e34e56-23ea-4b84-af48-fcfce68eab72.png)
+![componentDiagram](https://user-images.githubusercontent.com/98785911/202911552-65aab59e-9614-48c1-b4f4-00d789a659ab.png)
 
-En el diagrama de componentes ilustramos el diseño arquitectónico a nivel de las cinco historias de usuario en mención mediante el patrón MVVM, con 1 actividad y 6 fragmentos uno para cada funcionalidad. Esta actividad se comunican por medio de la VistaModelo con el Modelo que a su vez se comunica con el servicio de datos remotos (backend) mediante llamados HTTP.
+En el diagrama de componentes ilustramos el diseño arquitectónico a nivel de las cinco historias de usuario en mención mediante el patrón MVVM, con 1 actividad y 6 fragmentos uno para cada funcionalidad. Esta actividad se comunican por medio de la VistaModelo con el Repository que a su vez se comunica con el servicio de datos remotos (backend) mediante llamados HTTP. A su vez la capa de modelo se comunica con Vista Modelo y con repository.
 
 De esta manera abarcamos la totalidad de las 5 historias de usuario del Sprint 2 desarrolladas mediante el patrón idóneo para aplicaciones móviles android.
