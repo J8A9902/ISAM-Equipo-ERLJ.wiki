@@ -1,4 +1,4 @@
-### Retrospectiva Sprint 1
+### Retrospectiva Sprint 2
 
 
 ## Generación de ideas
@@ -6,24 +6,24 @@
 
 Cada integrantes expresó sus pensamientos respecto a los puntos débiles y posibles mejoras que aplicar en el siguiente Sprint.
 
-<img width="630" alt="RetrospectivaSprint1" src="https://user-images.githubusercontent.com/98785911/200721939-49327817-f636-40b6-9f5e-1dddee882127.png">
+![Grupo 23 - Starfish](https://user-images.githubusercontent.com/98785911/203675868-0649bb53-ed34-47b6-82f7-92d4ad8ac903.jpeg)
 
 
 ## Selección de prioridades
 --------------------
 
-Se evidencian tarjetas con pensamientos similares en torno a la distribución de trabajo, organización y planificación de tiempos, la curva de aprendizaje y las capacidades de cada miembro del equipo. Hubo consenso en varios puntos, para los cuales se realizó lluvia de ideas respecto a acciones de mejora que nos lleven a realizar de manera mejor y más efectiva las actividades correspondientes al Sprint 2.
+Se evidencia una mejora importante respecto a lo reportado en la retroalimentación del Sprint 1, por lo que se las acciones de mejora y los compromisos fueron acatados con éxito. En cuanto a lo encontrado en el Sprint 2 se observan tarjetas encaminadas a la mejora de la calidad del trabajo, por lo que durante este Sprint 3 se espera aumentar la calidad de la aplicación en términos de desarrollo con aprendizaje autonomo que permita aportar de manera individual al cumplimiento de las metas como equipo.
 
-<img width="325" alt="PuntosMejoraSprint1" src="https://user-images.githubusercontent.com/98785911/200722058-02f84eff-2571-41bd-ba89-0b2e5aa8786f.png">
 
 ## Acciones de mejora
 --------------------
 
-Dentro de las acciones de mejora, el uso eficiente y efectivo del tablero de kanban es una de las herramientas más útiles para mejorar nuestro desempeño como equipo, así mismo como las sesiones de pair programming para poner al mismo nivel los conocimientos de todos los miembros del equipo. De igual manera, se expresó la necesidad de cubrir las faltas de conocimiento con el desarrollo a conciencia de cada uno de los codeLabs propuestos cada semana y resolver dudas tanto en equipo como con recursos externos.
+Dentro de las acciones de mejora, se contempla el uso de técnicas de clean code en el desarrollo de código para favorecer la calidad del trabajo entregado como equipo. Así mismo es de gran importancia suplir faltas de conocimiento en temas específicos con la dedicación individual al estudio particular de los temas débiles.
 
-<img width="324" alt="AccionesMejoraSprint1" src="https://user-images.githubusercontent.com/98785911/200722216-468d10cf-4d2f-4841-a793-cb31d73f0cc0.png">
+![Grupo23-Starfish_compromisos](https://user-images.githubusercontent.com/98785911/203676935-f9fbcb50-88d2-496f-9976-9ddcc5e3f46f.jpeg)
+
 
 ## Conclusiones y análisis
 --------------------
 
-Se observa el crecimiento como equipo, los compromisos pactados durante la retrospectiva de Inception dieron frutos en el desarrollo del Sprint 1, aún hay cosas, principalmente de planificación y organización que requieren mejora pero el compromiso como equipo esta en mejorar cada uno de esos puntos para que el Sprint 2 sean lecciones aprendidas y el trabajo se desarrolle de manera más fluida, eficiente y con la mayor calidad posible.
+Se observa el crecimiento como equipo, los compromisos pactados durante la retrospectiva del Sprint 1 dieron frutos en el desarrollo del Sprint 2, aún hay cosas que requieren mejora pero el compromiso como equipo esta en mejorar cada uno de esos puntos para que el Sprint 3 sean lecciones aprendidas y el trabajo se desarrolle de manera más fluida, eficiente y con la mayor calidad posible.
