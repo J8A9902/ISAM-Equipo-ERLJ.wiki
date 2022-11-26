@@ -8,4 +8,4 @@ De acuerdo a lo proyectado (línea gris), se esperaba mantener un ritmo de traba
 
 La estimación que se realizo en el inceptión fue acertada en cuanto al número de puntos de historia de usuario para cada HU en cuanto a la cantidad de trabajo necesario respecto a una HU base. El desarrollo de la iteración 1 se vio afectada por la curva de aprendizaje que requirió trabajar con herramientas nuevas para los cuatro integrantes del equipo, sin embargo, la planeación desarrollada sirvió para mantener el ritmo de trabajo esperado y al finalizar la iteración realizar la entrega como se esperaba.
 
-Para el Sprint 2 nos sirvió mucho la epxeriencia adquirida en el sprint 1, a manera de lecciones aprendidas se tomaron medidas para mejorar el rendimiento del equipo y lograr los resultados esperados de la manera más eficiente y con calidad.
+Para el Sprint 2 nos sirvió mucho la experiencia adquirida en el sprint 1, a manera de lecciones aprendidas se tomaron medidas para mejorar el rendimiento del equipo y lograr los resultados esperados de la manera más eficiente y con calidad.
