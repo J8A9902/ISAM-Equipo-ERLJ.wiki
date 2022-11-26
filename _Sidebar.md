@@ -32,5 +32,6 @@
 -----------------
 #### Sprint 3
 * [Retrospectiva Sprint 2](retrospectiva2 "Retrospectiva2")
+* [Gráfica y reflexión de velocidad de la iteración 2](gráfica-de-velocidad-de-la-iteración-2)
 
 -----------------
