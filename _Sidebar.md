@@ -33,5 +33,6 @@
 #### Sprint 3
 * [Retrospectiva Sprint 2](retrospectiva2 "Retrospectiva2")
 * [Gráfica y reflexión de velocidad de la iteración 2](gráfica-de-velocidad-de-la-iteración-2)
+* [Reunion Semana 7](https://web.microsoftstream.com/video/b8c0ef1a-104c-492d-be1b-79b013da7b43)
 
 -----------------
