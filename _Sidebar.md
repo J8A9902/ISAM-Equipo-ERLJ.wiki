@@ -32,6 +32,7 @@
 -----------------
 #### Sprint 3
 * [Retrospectiva Sprint 2](retrospectiva2 "Retrospectiva2")
+* [Diseño arquitectónico del sistema](diseno-arquitectónico-del-sistema3 "Diseño arquitectónico del sistema3")
 * [Gráfica y reflexión de velocidad de la iteración 2](gráfica-de-velocidad-de-la-iteración-2)
 * [Reunion Semana 7](https://web.microsoftstream.com/video/b8c0ef1a-104c-492d-be1b-79b013da7b43)
 * [Micro optimizadores2](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EYcUq1totKlBgJZD9E5ck4QBqGUXHMlAYZ6O0_oj4ZNjOA?e=9jGdAY)
