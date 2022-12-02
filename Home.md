@@ -15,3 +15,5 @@
 
  [Semana 7](https://web.microsoftstream.com/video/b8c0ef1a-104c-492d-be1b-79b013da7b43)
 
+ [Semana 8](https://web.microsoftstream.com/video/c45593aa-8b11-422d-9855-904f92ed21bd)
+
