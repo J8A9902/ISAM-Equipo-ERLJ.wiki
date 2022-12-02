@@ -34,7 +34,8 @@
 * [Retrospectiva Sprint 2](retrospectiva2 "Retrospectiva2")
 * [Diseño arquitectónico del sistema](diseno-arquitectónico-del-sistema3 "Diseño arquitectónico del sistema3")
 * [Gráfica y reflexión de velocidad de la iteración 2](gráfica-de-velocidad-de-la-iteración-2)
-* [Reunion Semana 7](https://web.microsoftstream.com/video/b8c0ef1a-104c-492d-be1b-79b013da7b43)
+* [Reunión Semana 7](https://web.microsoftstream.com/video/b8c0ef1a-104c-492d-be1b-79b013da7b43)
+* [Reunión Semana 8](https://web.microsoftstream.com/video/c45593aa-8b11-422d-9855-904f92ed21bd)
 * [Micro optimizadores2](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EYcUq1totKlBgJZD9E5ck4QBqGUXHMlAYZ6O0_oj4ZNjOA?e=9jGdAY)
 * [Descripción de buenas prácticas para evitar ANRs](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EXxPKo3Oz2lDjHdVL5qmN9ABT1CGBrmkTtdFXD9IEek3Nw?e=aUjkLY)
 
