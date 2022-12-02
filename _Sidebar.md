@@ -38,6 +38,7 @@
 * [Reunión Semana 8](https://web.microsoftstream.com/video/c45593aa-8b11-422d-9855-904f92ed21bd)
 * [Micro optimizadores2](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EYcUq1totKlBgJZD9E5ck4QBqGUXHMlAYZ6O0_oj4ZNjOA?e=9jGdAY)
 * [Descripción de buenas prácticas para evitar ANRs](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EXxPKo3Oz2lDjHdVL5qmN9ABT1CGBrmkTtdFXD9IEek3Nw?e=aUjkLY)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EXF8-xkKQoZOqq4IryQdL8UBdVowVNKC8XEumDZ5-UaDHw?e=hiUsPQ)
 
 
 -----------------
