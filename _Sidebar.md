@@ -40,6 +40,7 @@
 * [Descripción de buenas prácticas para evitar ANRs](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EXxPKo3Oz2lDjHdVL5qmN9ABT1CGBrmkTtdFXD9IEek3Nw?e=aUjkLY)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EXF8-xkKQoZOqq4IryQdL8UBdVowVNKC8XEumDZ5-UaDHw?e=hiUsPQ)
 * [Accesibilidad y usabilidad](https://uniandes-my.sharepoint.com/:p:/g/personal/a_fajardor_uniandes_edu_co/ETTjd0WFVUJNjYf4g8dB8swBI9W743x4Gg05PRJDOXMpRA?e=vHBcOV)
+* [Perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/a_fajardor_uniandes_edu_co/EZRs08FbvipMurujWTAjQ2EBIP0RjkapobHwPU0D61TEjw?e=RqeVrz)
 
 
 -----------------
